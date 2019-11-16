@@ -9,14 +9,14 @@ _TODO: diagram for webgl structure_
 ### WebGL Components
 * Canvas: section in HTML page that will display the game/application
 * Program: graphics engine that will handle all the processing for the computer graphics
-* Vertex Shader: mini-program that handles calculations for the position of the vertices (points) in the virtual environment
-* Fragment Shader: mini-program that handles the calculations for the color/lighting of the objects and their pixels in the virtual environment
+* Vertex Shader: script that handles calculations for the position of the vertices (points) in the virtual environment
+* Fragment Shader: script that handles the calculations for the color/lighting of the objects and their pixels in the virtual environment
 
 ### Setting up a WebGL program
 1. Load and setup HTML's canvas
-2. Load and compile shaders from text
-3. Create the program by linking the shaders to the canvas
-4. Setup objects
-5. Draw Loop
+2. Setup simple Vertex Shader & Fragment Shader
+3. Initialize WebGL Graphics Program
+4. Setup Objects To Draw
+5. Create Draw Loop
 
 _TODO: add details with code snippets (add diagrams where needed)_
